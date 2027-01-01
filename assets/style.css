@@ -11,7 +11,9 @@ nav a:hover, footer a:hover { text-decoration: underline; }
 footer { justify-content: flex-start; align-items: center; flex-wrap: wrap; }
 footer span { margin-right: auto; font-weight: 500; }
 .lead { font-size: clamp(1.15rem, 1.7vw, 1.5rem); line-height: 1.4; max-width: 34ch; text-wrap: pretty; }
-.soon { font-weight: 700; }
+.get { display: inline-block; padding: 16px 28px; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.get:hover { background: var(--cobalt); }
+.caught .get { background: #fff; color: var(--ink); }
 section h2 { font-size: clamp(3rem, 8.4vw, 8rem); line-height: 1.08; }
 
 /* The hero is a round of the game: catching the impostor turns it red. */
